@@ -46,4 +46,4 @@ export interface VincularDesvincularEtiquetaArticulosResponseDto {
   articulosAfectados: string[]
 }
 
-export const NUMERO_MAXIMO_ETIQUETAS_EN_ARTICULO = 4
+export const NUMERO_MAXIMO_ETIQUETAS_EN_ARTICULO = 5
