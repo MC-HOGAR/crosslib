@@ -28,10 +28,13 @@ export const FieldsOptionsArticulosOrderBy: FieldOption[] = [
 export enum MarcasOrderBy {
   CODIGO = 'aik_ma_codigo',
   DESCRIPCION = 'aik_ma_descri',
-  ORDEN_CAROUSEL = 'marca_extension.maext_orden_carousel_destacadas'
+  ORDEN_CAROUSEL = 'marca_extension.maext_orden_carousel_destacadas',
+  /* Cantidad de artículos de la marca: el backend lo arma como `{ aikon_articulo: { _count: sentido } }`. */
+  CANT_ARTICULOS = 'aikon_articulo._count'
 }
 export const FieldsOptionsMarcasOrderBy: FieldOption[] = [
   { name: 'Código Marca', code: MarcasOrderBy.CODIGO },
   { name: 'Descripción', code: MarcasOrderBy.DESCRIPCION },
   { name: 'Posición carousel', code: MarcasOrderBy.ORDEN_CAROUSEL },
+  { name: 'Cant. Art.', code: MarcasOrderBy.CANT_ARTICULOS },
 ]
