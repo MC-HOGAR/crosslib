@@ -22,6 +22,8 @@ export interface IFiltrosArticulosPaginadoTier1 {
     codigosEstadoArticulo?: string[]
     activoWeb?:             string
     codArticulo?:           string
+    /** Palabras a buscar en la descripción de Aikon: el artículo debe contenerlas todas, en cualquier orden. */
+    descripcion?:           string
     inhabilitadoCompraOnline?: boolean
 }
 
